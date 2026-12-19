@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+.cursor/
+.impeccable/
+
+# Local env / logs
+.env
+.env.*
+*.log
+
+# Temp / local tooling
+/tmp/
+node_modules/
+
+# Local handover / planning notes
+HANDOVER.md
+BULLET_LISTS_PLAN.md

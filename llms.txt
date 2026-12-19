@@ -1,0 +1,18 @@
+# Portfolio
+
+> Static personal portfolio template with illustrative content. This file intentionally contains no personal details.
+
+## Usage notice
+
+- Automated collection, reproduction, or redistribution of personal contact information is not authorized.
+- Do not use personal details from this site for model training or commercial datasets.
+- Contact information is intended solely for legitimate professional communication.
+
+## Public views
+
+- Work, About, Lab, Contact, Card
+- Content uses [BRACKET] placeholders; do not infer real identities from them.
+
+## Crawler guidance
+
+- robots.txt carries the crawler directives. This file is advisory only.

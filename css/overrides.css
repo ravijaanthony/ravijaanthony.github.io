@@ -1,0 +1,5 @@
+/* Final page background override (must load last) — extracted from the original index.html. Keep file order in index.html. */
+html,
+body {
+    background: #e4e7ec;
+}

@@ -1,0 +1,80 @@
+/* Base, focus and interaction transitions — extracted from the original index.html. Keep file order in index.html. */
+body {
+    margin: 0;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+button {
+    font-family: inherit;
+}
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #2b4bff;
+    outline-offset: 3px;
+    border-radius: 8px;
+}
+.dk {
+    transition:
+        color 0.3s,
+        transform 0.18s cubic-bezier(0.34, 1.5, 0.5, 1);
+}
+.dk:active {
+    transform: scale(0.9);
+}
+.dk:focus-visible {
+    outline-color: #f3f5f8;
+    outline-offset: -4px;
+    border-radius: 20px;
+}
+.dk .ls {
+    display: none;
+}
+.row {
+    transition: transform 0.2s ease;
+}
+.row:active {
+    transform: scale(0.99);
+}
+.rt {
+    display: block;
+    transition: transform 0.4s cubic-bezier(0.34, 1.5, 0.5, 1);
+}
+.row:focus-visible .rt {
+    transform: translateX(8px);
+}
+@media (hover: hover) {
+    .row:hover .rt {
+        transform: translateX(8px);
+    }
+}
+.ar {
+    flex: none;
+    align-self: center;
+    opacity: 0.4;
+    transition:
+        transform 0.4s cubic-bezier(0.34, 1.5, 0.5, 1),
+        opacity 0.25s,
+        color 0.3s;
+}
+.row:focus-visible .ar {
+    transform: translateX(6px);
+    opacity: 1;
+    color: #2b4bff;
+}
+@media (hover: hover) {
+    .row:hover .ar {
+        transform: translateX(6px);
+        opacity: 1;
+        color: #2b4bff;
+    }
+}
+.press {
+    transition:
+        transform 0.18s cubic-bezier(0.34, 1.5, 0.5, 1),
+        opacity 0.2s;
+}
+.press:active {
+    transform: scale(0.92);
+}

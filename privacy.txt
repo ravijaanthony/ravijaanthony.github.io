@@ -1,0 +1,28 @@
+Personal Portfolio Privacy Notice
+
+This is a static portfolio website. It has no user accounts,
+no analytics, no cookies, and no advertising trackers.
+
+Hosting
+The site is hosted on GitHub Pages. Standard request data
+(such as IP address, browser information, and requested pages)
+may be processed by GitHub as part of serving the site.
+
+Fonts
+The site loads fonts from Google Fonts. That request is handled
+by Google and may include standard request data.
+
+Contact
+The contact form opens the visitor's email client with a
+pre-filled message. Nothing is submitted to a server by this
+website. Copy actions use the browser clipboard and stay local
+to the visitor's device.
+
+Use of information
+Contact information shown on this site is intended solely for
+legitimate professional communication. Automated collection,
+redistribution, or commercial exploitation of personal
+information is not authorized.
+
+For professional enquiries, use the contact options on the
+Contact view.

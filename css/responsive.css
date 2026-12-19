@@ -1,0 +1,102 @@
+/* Responsive and reduced-motion overrides — extracted from the original index.html. Keep file order in index.html. */
+@media (max-width: 520px) {
+    .dk {
+        font-size: 9px !important;
+        letter-spacing: 0 !important;
+    }
+}
+@media (min-width: 861px) {
+    .abp {
+        margin-top: clamp(16px, 6vh, 56px);
+    }
+}
+@media (max-width: 400px) {
+    .dk .lf {
+        display: none;
+    }
+    .dk .ls {
+        display: inline;
+    }
+}
+@media (max-width: 860px) {
+    .app {
+        height: 100dvh !important;
+        min-height: 0 !important;
+    }
+    .wk {
+        flex-direction: column;
+        overflow-y: auto;
+        gap: 20px;
+    }
+    .wk-l {
+        flex: none;
+        overflow: visible;
+        min-height: auto;
+        padding-right: 0;
+        padding-bottom: 110px;
+    }
+    .wk-prev,
+    .hc {
+        display: none !important;
+    }
+    .wk-r {
+        flex: none;
+        order: -1;
+        max-height: none;
+        max-width: none;
+        align-self: stretch;
+        overflow: visible;
+        padding-bottom: 0;
+    }
+    .cs {
+        padding-right: 0;
+        padding-bottom: 110px;
+    }
+    .rtile {
+        display: block;
+        position: relative;
+        flex: none;
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        overflow: hidden;
+    }
+    .rn,
+    .rk {
+        display: none;
+    }
+    .rkm,
+    .mh {
+        display: block;
+    }
+    .wk-l .row {
+        align-items: center !important;
+        gap: 14px !important;
+    }
+    .jr {
+        flex-wrap: wrap !important;
+        gap: 4px 12px !important;
+    }
+    .jy {
+        flex: 0 0 100% !important;
+        width: auto !important;
+    }
+    .ph {
+        width: 64px !important;
+        height: 80px !important;
+    }
+}
+@media (max-width: 860px), (pointer: coarse) {
+    :is(.sec, .scr, .wk, .wk-l, .wk-r, .cs) {
+        scrollbar-width: none;
+    }
+    :is(.sec, .scr, .wk, .wk-l, .wk-r, .cs)::-webkit-scrollbar {
+        display: none;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: 0.01ms !important;
+        animation: none !important;
+    }
+}
