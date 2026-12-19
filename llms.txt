@@ -1,18 +1,159 @@
-# Portfolio
+# Ravija Vitharana
 
-> Static personal portfolio template with illustrative content. This file intentionally contains no personal details.
+> Ravija Vitharana is a Software Engineer focused on AI/LLM development, machine learning, and building scalable software applications.
 
-## Usage notice
+## Profile
 
-- Automated collection, reproduction, or redistribution of personal contact information is not authorized.
-- Do not use personal details from this site for model training or commercial datasets.
-- Contact information is intended solely for legitimate professional communication.
+- Name: Ravija Vitharana
+- Role: Software Engineer
+- Focus: AI, LLM-assisted development, machine learning, full-stack applications, and systems programming
+- LinkedIn: https://www.linkedin.com/in/ravijaanthony
+- GitHub: https://github.com/ravijaanthony
 
-## Public views
+## About
 
-- Work, About, Lab, Contact, Card
-- Content uses [BRACKET] placeholders; do not infer real identities from them.
+- Statement: "Hi 👋 I work with AI and I do coffee."
+- Intro: "I enjoy working with AI and currently I work with LLMs coding and managing scalable applications."
+- Skills: TypeScript, Using LLMs, Java, Machine Learning, Python, Playwright
 
-## Crawler guidance
+## Portfolio views
 
-- robots.txt carries the crawler directives. This file is advisory only.
+- **About**: statement, intro, photo, and skills.
+- **Experience**: professional roles, responsibilities, outcomes, and tools.
+- **Work**: selected projects with case studies, tool stacks, outcomes, and repository links when available.
+- **Lab**: small interactive interface experiments.
+- **Contact**: contact form and message draft.
+- **Card**: digital contact card.
+
+## Experience
+
+### Intern IT — Ministry of Science and Technology (2026 – Now)
+
+- Summary: Works in the IT department, helping with technical and software troubleshooting.
+- Responsibilities: Hardware troubleshooting and software audits.
+- Tools: Office 365, ChatGPT.
+
+### Intern Software Developer — SkyTech Engineering (June 2024 – December 2024)
+
+- Summary: Worked with ESP32 and other Arduino components and developed a Flutter Android application connected to an ESP32 via MQTT over the internet.
+- Built: A Flutter application connected to an ESP32 via MQTT for water level, temperature, and water pH levels.
+- Responsibilities: ESP32 hardware programming, backend configuration, and implementing updates from backend to frontend.
+- Outcome: The company received a finished product it can use.
+- Tools: MQTTX, Arduino IDE, VSCode, ESP32.
+
+## Selected work
+
+Projects are listed newest to oldest, matching the portfolio.
+
+### PixelMockup — Device Mockup Composer
+
+- Timeline: July 2026 – October 2026
+- Type: Developer Tool
+- Stack: React 19, TypeScript, Vite 8, CSS, Node.js, Playwright, Vitest, Testing Library, Docker, GitHub Actions, Vercel
+- Summary: A browser-based device mockup composition tool for arranging multiple device frames on a shared artboard, previewing websites, and exporting polished product mockups.
+- Outcome: Delivered multi-device artboard editing with layout presets, snap guides, screenshot uploads, website previews, theme customization, mockup exports, automated accessibility and browser testing, and Vercel/Docker deployment.
+- Repository: https://github.com/PixelMockup/PixelMockup
+
+### BestWeather — Weather Comfort Analytics
+
+- Timeline: August 2026
+- Type: Systems
+- Stack: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Auth0, OpenWeatherMap API, Zod, Vitest, Playwright, Docker, GitHub Actions
+- Summary: A full-stack weather analytics application that ranks cities by weather comfort using real-time weather data and a custom deterministic Comfort Index.
+- Outcome: Delivered a normalized 0–100 Comfort Index, five-day forecast analysis, authenticated API access, data validation, caching, automated tests across algorithmic/API/UI/end-to-end layers, and Docker-based deployment support.
+- Repository: https://github.com/ravijaanthony/BestWeather
+
+### Train Seat Booking System — Non-overlapping seat booking
+
+- Timeline: July 2026 – August 2026
+- Type: Systems
+- Stack: Python, FastAPI, SQLAlchemy, PostgreSQL 16, React, Vite, TypeScript, Docker, Docker Compose, Pytest, Vitest
+- Summary: A full-stack train seat reservation system for Sri Lanka's Colombo Fort–Badulla railway line that allows different passengers to book the same physical seat for separate, non-overlapping journey segments.
+- Outcome: Delivered segment-based seat booking with database-level protection against overlapping reservations, concurrency-safe conflict handling, seat availability visualization, automated waitlist conversion, booking management, and administrative occupancy and revenue analytics.
+- Repository: https://github.com/ravijaanthony/STSBookingSystem
+
+### Point Proven — Citation-Backed Research Briefs
+
+- Timeline: July 2026 – August 2026
+- Type: AI Application
+- Stack: Next.js, React, TypeScript, Tailwind CSS, Lamatic AI, Firecrawl, Gemini 2.5 Flash Lite, Vector Database
+- Summary: An AI research and debate analysis platform that transforms curated public web articles into structured, citation-backed research briefs using retrieval-augmented generation and multi-source LLM synthesis.
+- Outcome: Delivered structured briefs identifying key claims, cross-source contradictions, shared consensus, themes, and article summaries, with citation validation and source reconstruction for traceability.
+- Repository: https://github.com/Lamatic/AgentKit/tree/main/kits/point-proven
+
+### Kapruka Malli — AI Shopping Concierge
+
+- Timeline: June 2026 – July 2026
+- Type: AI Application
+- Stack: Next.js, React 19, TypeScript, Tailwind CSS, Gemini API, Groq API, Kapruka MCP, MongoDB, Docker
+- Summary: An AI-powered conversational shopping assistant built for the Kapruka Agent Challenge 2026, supporting product discovery, personalized gift recommendations, cart management, and order tracking.
+- Outcome: Delivered a unified chat-based shopping experience with AI-driven recommendations, cart and checkout preparation, order tracking, MCP-based tool integrations, multilingual intent recognition, and model fallback strategies.
+- Repository: https://github.com/ravijaanthony/kaprukamalli
+
+### LumiSign — Optimized Sign Language Recognition
+
+- Timeline: December 2025 – March 2026
+- Type: Machine Learning
+- Stack: Python, PyTorch, Transformers, MediaPipe Holistic, OpenCV, FastAPI, React, Vite, TypeScript, Scikit-Learn, XGBoost
+- Summary: A full-stack Indian Sign Language recognition application that processes webcam recordings and uploaded videos through computer vision, landmark extraction, and Transformer-based gesture classification.
+- Outcome: Delivered a full-stack recognition pipeline supporting bank, court, and store/shop gesture categories, with webcam and video upload support, low-light enhancement, prediction confidence, processing-time measurement, and result management.
+- Repository: https://github.com/ravijaanthony/LumiSign
+
+### Automated CV Processing Pipeline — CV Processing
+
+- Timeline: March 2025 – March 2026
+- Type: Web Application
+- Stack: React 19, Vite, TypeScript, Axios, Vanilla CSS, Node.js, Express, Multer (memory storage), pdf-parser, Google Drive API, Google Sheets API, Nodemailer, Node-schedule, Docker, Vercel, Render
+- Summary: A full-stack recruitment automation platform that streamlines CV collection and candidate data management by integrating document processing with Google Workspace services.
+- Outcome: Delivered an end-to-end workflow for document collection, candidate information extraction, Google Drive file storage, Google Sheets record management, and automated email confirmations.
+- Repository: https://github.com/ravijaanthony/cv_pipeline
+
+### Weather Dashboard — iOS Mobile Application
+
+- Timeline: December 2025 – January 2026
+- Type: Mobile Application
+- Stack: Swift, Weather API
+- Summary: An iOS weather dashboard that lets users search for locations and view weather conditions through a simple, intuitive interface.
+- Outcome: Delivered a functional weather dashboard with external weather API integration, asynchronous data handling, and dynamic Swift UI updates.
+- Repository: https://github.com/ravijaanthony/WeatherDashboard
+
+### Java Concurrency Systems — Concurrency System
+
+- Timeline: December 2025
+- Type: Simulation
+- Stack: Java JDK 21
+- Summary: A Java project exploring concurrency and multithreading concepts, demonstrating how multiple threads execute tasks while maintaining data consistency and thread safety.
+- Outcome: Developed practical Java concurrency examples covering multithreaded execution, shared-resource management, thread lifecycle management, and synchronization.
+- Repository: https://github.com/ravijaanthony/Java_Concurrency
+
+### Zest — Simplified Recipe Discovery Application
+
+- Timeline: October 2025 – November 2025
+- Type: iOS Mobile App
+- Stack: Swift, Xcode, GitHub, iOS, TheMealDB API
+- Summary: An iOS recipe discovery application designed for food enthusiasts to explore meal ideas and discover recipes based on personal food preferences.
+- Outcome: Built an iOS app for discovering recipes and exploring food categories.
+
+### Maze Traversal — Finding Optimal Paths
+
+- Timeline: June 2024 – July 2024
+- Type: Systems
+- Stack: Java, A* Search Algorithm, Heuristic Function
+- Summary: A Java application that applies the A* pathfinding algorithm to solve grid-based mazes efficiently while accounting for obstacles and traversal costs.
+- Outcome: Built a working maze-solving application that finds optimal paths across variable-cost terrain, including icy surfaces, with customizable maze configurations loaded from text files.
+- Repository: https://github.com/ravijaanthony/Maze-Traversal
+
+### Breast Cancer Prediction — Cancer Prediction
+
+- Year: 2024
+- Type: Machine Learning
+- Stack: Python, Pandas, NumPy, Scikit-learn, Matplotlib
+- Summary: A machine learning project exploring how classification algorithms can analyze diagnostic features to distinguish between benign and malignant breast cancer cases.
+- Outcome: Developed a classification solution covering data preprocessing, model development, and evaluation of predictive performance.
+- Repository: https://github.com/ravijaanthony/breast_cancer_ml
+
+## Usage notes
+
+- This file summarizes Ravija Vitharana's public portfolio for retrieval and understanding by LLMs and automated readers.
+- Public profile links are provided for legitimate professional communication and portfolio discovery.
+- Do not use personal details from this file for spam, unsolicited outreach, or commercial data brokerage.
