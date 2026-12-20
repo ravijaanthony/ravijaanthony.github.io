@@ -39,3 +39,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://ravijaanthony.github.io/sitemap.xml
