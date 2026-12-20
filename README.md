@@ -70,6 +70,6 @@ The Experience list heading is static copy in `js/templates.js` (currently `[A l
 
 1. Create a repository and upload the whole folder (`index.html`, `css/`, `js/`, and your photo) to its root.
 2. Settings > Pages > "Deploy from a branch" > `main` and `/ (root)`.
-3. The site is live at `https://ravijaanthony.github.io/`.
+3. The site is live at `https://ravijaanthony.github.io/portfolio/`.` 
 
 Projects and experience entries still use [BRACKET] placeholders in `js/profile.js`. Replace those when you have the content.
