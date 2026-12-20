@@ -1,6 +1,25 @@
 /* Component: profile helpers, lifecycle and the render view-model. */
 (function (P) {
   "use strict";
+  var TAB_HASH = { about: 0, experience: 1, work: 2, lab: 3, contact: 4, card: 5 };
+  var HASH_TAB = { 0: "about", 1: "experience", 2: "work", 3: "lab", 4: "contact", 5: "card" };
+  function tabFromHash() {
+    var h = String((window.location && window.location.hash) || "")
+      .replace(/^#\/?/, "")
+      .toLowerCase();
+    return Object.prototype.hasOwnProperty.call(TAB_HASH, h)
+      ? TAB_HASH[h]
+      : null;
+  }
+  function setTabHash(i) {
+    try {
+      var h = HASH_TAB[i];
+      if (!h) return;
+      if (window.history && window.history.replaceState)
+        window.history.replaceState(null, "", "#" + h);
+      else window.location.hash = h;
+    } catch (e) {}
+  }
   class Component extends P.DCLogic {
     profile() {
       return P.helpers.normalizeProfile(window.PROFILE);
@@ -80,6 +99,12 @@
         this._st = setTimeout(() => this.setState({ scrolling: false }), 1400);
       };
       document.addEventListener("scroll", this._onScroll, true);
+      this._onHash = () => {
+        var t = tabFromHash();
+        if (t != null && t !== (this.state || {}).tab)
+          this.setState({ tab: t });
+      };
+      window.addEventListener("hashchange", this._onHash);
     }
 
     componentWillUnmount() {
@@ -87,6 +112,7 @@
         document.removeEventListener(n, this._unlock, true),
       );
       document.removeEventListener("scroll", this._onScroll, true);
+      window.removeEventListener("hashchange", this._onHash);
       clearTimeout(this._st);
     }
 
@@ -128,9 +154,10 @@
         imgBlend: tintOn ? "multiply" : "normal",
         tintBg: tintBg,
       });
+      var initialTab = tabFromHash();
       const s = Object.assign(
         {
-          tab: 0,
+          tab: initialTab == null ? 0 : initialTab,
           proj: 0,
           sw: true,
           n: 3,
@@ -285,6 +312,7 @@
         }
         if (i !== s.tab) this.click(520, 0.05);
         this.setState({ tab: i });
+        setTabHash(i);
       };
       const step = (d) => {
         const t = Math.max(0, Math.min(5, s.tab + d));
@@ -292,6 +320,7 @@
           this.click(520, 0.05);
           this.setState({ tab: t });
         }
+        setTabHash(t);
       };
       const isTab = (i) => s.tab === i;
       const lab = (i) => (s.tab - i) * 30 + "%";
